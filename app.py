@@ -7,21 +7,6 @@ st.set_page_config(
     layout="wide"
 )
 
-# KODE CSS PEMAKSA WARNA KREM (Latar & Sidebar)
-st.markdown("""
-    <style>
-    /* Mengubah warna latar belakang utama jadi krem */
-    .stApp {
-        background-color: #F5F2EB !important;
-    }
-    
-    /* Mengubah warna teks utama jadi gelap agar kontras */
-    body, p, span, label, h1, h2, h3, h4, h5, h6 {
-        color: #2C2C2C !important;
-    }
-    </style>
-""", unsafe_allow_html=True)
-
 # TARUH KODE CSS BARU DI SINI
 st.markdown("""
     <style>
